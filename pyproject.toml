@@ -37,7 +37,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-doppler = ["hypeman-social[doppler]>=0.3.0,<0.4"]
+doppler = ["hypeman-social[doppler]>=0.3.0,<0.5"]
 gemini = ["hypeman-social[gemini]>=0.3.0,<0.4"]
 dev = ["pytest>=9.1.1", "ruff>=0.15.0"]
 
