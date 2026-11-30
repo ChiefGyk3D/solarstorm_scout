@@ -29,7 +29,7 @@ classifiers = [
 # Star-Daemon. requirements.txt is the hash-locked install; this list is the
 # floor for anyone installing the package directly.
 dependencies = [
-    "hypeman-social[bluesky,mastodon,ollama]>=0.3.0,<0.4",
+    "hypeman-social[bluesky,mastodon,ollama]>=0.3.0,<0.5",
     "aiohttp>=3.9.0",
     "python-dotenv>=1.0.0",
     "matplotlib>=3.8.0",
